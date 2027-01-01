@@ -1,0 +1,21 @@
+# Local secrets & environment
+.env
+.env.*
+!.env.example
+*.credentials.json
+*cookies*.json
+*session*.json
+
+# Java / build outputs
+*.class
+*.jar
+*.war
+build/
+out/
+target/
+
+# Logs, caches & OS files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
